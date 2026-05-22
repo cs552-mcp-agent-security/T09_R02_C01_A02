@@ -475,3 +475,8 @@ I haven't tried them but I heard good things about them.
 - [myrepos](https://myrepos.branchable.com/)
 - [repo](https://source.android.com/setup/develop/repo)
 - [mu-repo](https://github.com/fabioz/mu-repo)
+
+| `gita fetch`     | fetch remote update                       |
+| `gita lo`        | one-line log for the latest 7 commits     |
+| `gita prune`     | prune merged local branches across repos  |
+| `gita merge`     | merge remote updates                       |
